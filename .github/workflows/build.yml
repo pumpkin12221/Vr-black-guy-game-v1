@@ -46,7 +46,7 @@ jobs:
           GODOT_ANDROID_KEYSTORE_DEBUG_PASSWORD: android
         run: |
           mkdir -p game/build
-          ./godot --headless --path game --import
+          ./godot --headless --path game --import || ./godot --headless --path game --import
           ./godot --headless --path game --install-android-build-template --export-debug "Quest" build/CanopyTag-Quest.apk
           ./godot --headless --path game --export-debug "Phone" build/CanopyTag-Phone.apk
           ls -l game/build
